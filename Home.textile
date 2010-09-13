@@ -29,3 +29,5 @@ From initCallback you can call the following functions:
 # update() - force container to update internal data to fit in current window size
 
 All buttons can be completete customized via css.
+
+Look at test example for details.
