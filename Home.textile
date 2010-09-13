@@ -16,9 +16,16 @@ Options are:
 # zoom_max - max zoom, that can be achieved (default 5 means 100% * 5)
 # zoom_min - minimal zoom, that can be achieved (default -5 means 100% / 5)
 # zoom_delta - zoom step when pressing controls or scrolling with mouse ( default 1)
+# update_on_resize - boolean; if false plugin doesn't update on window resize and this can be controlled manually (default true)
 
-All buttons can be completele customized via css.
-Also, there are functions to control plugin externally:
-# $.iviewer.fit - fit image in container
-# $.iviewer.toOrig - return image to original size
-# $.iviewer.zoom(delta) - change zoom value by delta
+Callbacks:
+# onZoom - is called on zoom change
+# initCallback - callback allows to control plugin externally, instance object is passed as a parameter;
+
+From initCallback you can call the following functions:
+# zoom(delta) - zoom image by delta
+# fit() - fit image in container
+# toOrig() - set image to original size
+# update() - force container to update internal data to fit in current window size
+
+All buttons can be completete customized via css.
