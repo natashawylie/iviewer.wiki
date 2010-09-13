@@ -1,1 +1,24 @@
-Welcome to the iviewer wiki!
+JQuery.iviewer is a jquery plugin used to load and view image in container with ability to zoom image and to drag it with mouse in container.
+
+Plugin is expected to work in ie6+, ff2+, google chrome, opera 9+, safari.
+
+Demo: http://test.dpetroff.ru/jquery.iviewer/test/
+Usage:
+Div container must have position: absolute or position: relative, width and height for plugin to work correctly. For opera container has alse to be wrapped in the div with overflow:hidden (see demo page).
+To run plugin add to your code:
+<pre><code>
+$("#yourid").iviewer(options);
+</code></pre>
+Options are:
+# src - url to the image
+# ui_disabled - if true, toolbar buttons will not be added
+# zoom - zoom at plugin start (default 0 means 100%);
+# zoom_max - max zoom, that can be achieved (default 5 means 100% * 5)
+# zoom_min - minimal zoom, that can be achieved (default -5 means 100% / 5)
+# zoom_delta - zoom step when pressing controls or scrolling with mouse ( default 1)
+
+All buttons can be completele customized via css.
+Also, there are functions to control plugin externally:
+# $.iviewer.fit - fit image in container
+# $.iviewer.toOrig - return image to original size
+# $.iviewer.zoom(delta) - change zoom value by delta
