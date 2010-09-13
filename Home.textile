@@ -37,6 +37,7 @@ containerToImage(x,y) - converts point coordinates from container to image origi
 imageToContainer(x,y) - converts point coordinates from image original size to container
 update() - force container to update internal data to fit in current window size
 update_container_info() - update iviewer object to actual container size
+loadImage(src) - load different image in viewer. Image will be zoomed to settings.zoom value. Previous image is not cached and zoom value is not remembered
 
 From initCallback you can call the following functions:
 # zoom(delta) - zoom image by delta
