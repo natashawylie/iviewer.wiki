@@ -6,7 +6,7 @@ Demo: http://test.dpetroff.ru/jquery.iviewer/test/
 Usage:
 Div container must have position: absolute or position: relative, width and height for plugin to work correctly. For opera container has also to be wrapped in the div with overflow:hidden (see demo page). 
 
-Don't forget to look for known issues.
+Don't forget to look for known issues and to read the [[Frequently Asked Questions]]
 
 To run plugin add to your code:
 <pre><code>
