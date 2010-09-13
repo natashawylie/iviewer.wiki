@@ -4,7 +4,10 @@ Plugin is expected to work in ie6+, ff2+, google chrome, opera 9+, safari.
 
 Demo: http://test.dpetroff.ru/jquery.iviewer/test/
 Usage:
-Div container must have position: absolute or position: relative, width and height for plugin to work correctly. For opera container has alse to be wrapped in the div with overflow:hidden (see demo page).
+Div container must have position: absolute or position: relative, width and height for plugin to work correctly. For opera container has also to be wrapped in the div with overflow:hidden (see demo page). 
+
+Don't forget to look for known issues.
+
 To run plugin add to your code:
 <pre><code>
 $("#yourid").iviewer(options);
@@ -45,6 +48,9 @@ From initCallback you can call the following functions:
 # toOrig() - set image to original size
 # update() - force container to update internal data to fit in current window size
 
-All buttons can be completete customized via css.
+All buttons can be completely customized via css.
 
 Look at test example for details.
+
+Known issues:
+Setting display:none will result in errors, because browsers set width and height to zero in this case.
