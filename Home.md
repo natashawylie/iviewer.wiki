@@ -61,3 +61,5 @@ Setting display:none will result in errors, because browsers set width and heigh
 ## Showcase
 
 * [[http://peterrohs.nl/]]
+* [[http://vnsbrieven.org/]] ( Look [[here|http://www.vnsbrieven.org/VNS/DALF.db.VNS.KVDWEDB.055?lang=en]] for example )
+* [[ctb.kantl.be|http://ctb.kantl.be/corpora/CPWNL/CPWNL.xq]] ( Look [[here|http://ctb.kantl.be/corpora/CPWNL/CPWNL.xq?lemS=abc&lem=l51.003*&schriftS=plaats&schrift=s178*s179*s180*]] for example )
