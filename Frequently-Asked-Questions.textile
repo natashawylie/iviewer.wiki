@@ -1,5 +1,5 @@
 *Q. How can I change image in the image in active instance of iviewer?*
 A. In the most recent version of iviewer the plugin object is stored in data(), so the object can be accessed the following way:
 
-pre. var obj = $("#field").data('viewer');
+pre. var obj = $("#field").data('iviewer');
 obj.loadImage( url );
