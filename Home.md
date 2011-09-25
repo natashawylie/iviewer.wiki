@@ -44,7 +44,7 @@ All callbacks are fired with caller set ro iviewer object. Useful fields and met
 * loadImage(src) - load different image in viewer. Image will be zoomed to settings.zoom value. Previous image is not cached and zoom value is not remembered
 
 All the methods should be called through jquery ui notation:
-`$('#viewer').iviewer()`
+`$('#viewer').iviewer('method', 'arg1', 'arg2')`
 
 All buttons can be completely customized via css.
 
