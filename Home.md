@@ -9,7 +9,7 @@ Div container must have position: absolute or position: relative, width and heig
 Don't forget to look for known issues and to read the [[Frequently Asked Questions]]
 
 To run plugin add to your code:
-`$("#yourid").iviewer('method', options);`
+`$("#yourid").iviewer(options);`
 
 Options are:
 
