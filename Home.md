@@ -1,4 +1,4 @@
-JQuery.iviewer is a jquery plugin used to load and view image in container with ability to zoom image and to drag it with mouse in container.
+JQuery.iviewer is an jquery ui widget representing image viewer component used to load and view image with ability to zoom image and to drag it with mouse in container.
 
 Plugin is expected to work in ie6+, ff2+, google chrome, opera 9+, safari.
 
@@ -9,7 +9,7 @@ Div container must have position: absolute or position: relative, width and heig
 Don't forget to look for known issues and to read the [[Frequently Asked Questions]]
 
 To run plugin add to your code:
-`$("#yourid").iviewer(options);`
+`$("#yourid").iviewer('method', 'arg1', arg2);`
 
 Options are:
 
@@ -29,7 +29,6 @@ Callbacks:
 * onDrag - is called during drag action
 * onMouseMove - is triggered when mouse moves over image
 * onClick - is triggered, when user clicks on the image. All callbacks besides onZoom have one parameter - coords = {x,y}, which contains pointer coordinates on image. Coordinates are reduced to the original image size;
-* initCallback - callback allows to control plugin externally;
 
 All callbacks are fired with caller set ro iviewer object. Useful fields and methods:
 
@@ -44,12 +43,8 @@ All callbacks are fired with caller set ro iviewer object. Useful fields and met
 * update_container_info() - update iviewer object to actual container size
 * loadImage(src) - load different image in viewer. Image will be zoomed to settings.zoom value. Previous image is not cached and zoom value is not remembered
 
-From initCallback you can call the following functions:
-
-* zoom(delta) - zoom image by delta
-* fit() - fit image in container
-* toOrig() - set image to original size
-* update() - force container to update internal data to fit in current window size
+All the methods should be called through jquery ui notation:
+`$('#viewer').iviewer()`
 
 All buttons can be completely customized via css.
 
