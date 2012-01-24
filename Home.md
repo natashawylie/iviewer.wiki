@@ -19,6 +19,7 @@ Options are:
 * zoom_max - max zoom, that can be achieved (%)
 * zoom_min - minimal zoom, that can be achieved (%)
 * zoom_delta - zoom scale step when pressing controls or scrolling with mouse ( default 1.4)
+* zoom_animation - whether the zoom change should be animated ( default true)
 * zoom_base - value in %, which is used in calculation of image scale. Zoom is calculated by formula zoom_base * pow(zoom_delta, n)
 * update_on_resize - boolean; if false plugin doesn't update on window resize and this can be controlled manually (default true)
 
