@@ -23,17 +23,27 @@ Options are:
 * zoom_base - value in %, which is used in calculation of image scale. Zoom is calculated by formula zoom_base * pow(zoom_delta, n)
 * update_on_resize - boolean; if false plugin doesn't update on window resize and this can be controlled manually (default true)
 
-Callbacks:
+Callbacks and events:
 
-* onZoom(new_zoom) - is called on zoom change. new_zoom - new zoom value to be set. If callback returns false, action is aborted;
-* onStartDrag - is called when user starts to drag image; if false action aborts
-* onDrag - is called during drag action
-* onMouseMove - is triggered when mouse moves over image
-* onClick - is triggered, when user clicks on the image. All callbacks besides onZoom have one parameter - coords = {x,y}, which contains pointer coordinates on image. Coordinates are reduced to the original image size;
+* onZoom(ev, new_zoom) - is called on zoom change. new_zoom - new zoom value to be set. If callback returns false, action is aborted;
+* onAfterZoom(ev, new_zoom) - is called on zoom change after animation is complete
+* onStartDrag(ev, point) - is called when user starts to drag image; if false action aborts. Point object contains the coordinated of pointer on the image in the original size without rotation.
+* onDrag(ev, point) - is called during drag action. Point object contains the coordinated of pointer on the image in the original size without rotation.
+* onStopDrag(ev, point) - is called when user stops dragging the image image. Point object contains the coordinated of pointer on the image in the original size without rotation.
+* onMouseMove(ev, point) - is triggered when mouse moves over image. Point object contains the coordinated of pointer on the image in the original size without rotation.
+* onClick(ev, point) - is triggered, when user clicks on the image. Point object contains the coordinated of pointer on the image in the original size without rotation.
+* onStartLoad(ev, src) - is triggered, when widget starts loading new image; src is the url of the new image.
+* onFinishLoad(ev, src) - is triggered, when widget loads the new image; src is the url of the new image.
 
-All callbacks are fired with caller set ro iviewer object. Useful fields and methods:
+This keyword points to the widget original node, as it is in every event handler in jquery. ev argument is a jQuery.Event object. It was introduced because jQuery UI requires this. Also, all these callbacks are fired as events, so the can be listened with bind. The name of the event is `iviewer` word + callback name in lowercase. E.g.
+
+`$('#viewer').bind('ivieweronfinishload', function(ev, src) { /* handle this */ })`
+
+Useful fields and methods:
 
 * set_zoom(value) - set zoom to value, in %
+* angle(value, abs) - rotate the image. If abs is false or not defined. the rotation will procceed relative to the current image position or set absolutely otherwise. If no parameters were passed the method will return the current image angle.
+* info(prop, dropRotation) - get some info about the image. Valid values for prop are: display_width, display_height - current physical dimensions of the image; orig_width, orig_height - dimensions of the original image; angle - current rotation angle; zoom - current zoom value in %; src - url of current image;
 * fit() - fit image into container
 * center() - center image in container
 * zoom_by(value) - change image scale by value. E.g. +1 multiplies zoom by zoom_delta, -1 - reduces by zoom_delta
@@ -46,6 +56,8 @@ All callbacks are fired with caller set ro iviewer object. Useful fields and met
 
 All the methods should be called through jquery ui notation:
 `$('#viewer').iviewer('method', 'arg1', 'arg2')`
+
+To handle image object $.ui.iviewer.ImageObject was introduced. Although it's exposed to allow it's modification, try it on your own risk.
 
 All buttons can be completely customized via css.
 
