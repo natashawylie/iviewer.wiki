@@ -34,6 +34,7 @@ Callbacks and events:
 * onClick(ev, point) - is triggered, when user clicks on the image. Point object contains the coordinated of pointer on the image in the original size without rotation.
 * onStartLoad(ev, src) - is triggered, when widget starts loading new image; src is the url of the new image.
 * onFinishLoad(ev, src) - is triggered, when widget loads the new image; src is the url of the new image.
+* angle(ev, {angle: angle}) - is triggered, when the image is rotated. angle specified absolute angle at which image is rotated at the moment.
 
 This keyword points to the widget original node, as it is in every event handler in jquery. ev argument is a jQuery.Event object. It was introduced because jQuery UI requires this. Also, all these callbacks are fired as events, so the can be listened with bind. The name of the event is `iviewer` word + callback name in lowercase. E.g.
 
