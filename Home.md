@@ -51,8 +51,7 @@ Useful fields and methods:
 * moveTo(x,y) - move point on the container to the center if container
 * containerToImage(x,y) - converts point coordinates from container to image original
 * imageToContainer(x,y) - converts point coordinates from image original size to container
-* update() - force container to update internal data to fit in current window size
-* update_container_info() - update iviewer object to actual container size
+* update() - update iviewer object to actual container size
 * loadImage(src) - load different image in viewer. Image will be zoomed to settings.zoom value. Previous image is not cached and zoom value is not remembered
 
 All the methods should be called through jquery ui notation:
