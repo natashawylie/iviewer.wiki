@@ -1,5 +1,7 @@
 JQuery.iviewer is an jquery ui widget representing image viewer component used to load and view image with ability to zoom image and to drag it with mouse in container.
 
+**Note that "jquery UI widget" is important. You need to use jquery ui, not standalone jquery.**
+
 Plugin is expected to work in ie6+, ff2+, google chrome, opera 9+, safari.
 
 Demo: [[http://test.dpetroff.ru/jquery.iviewer/test/]]
