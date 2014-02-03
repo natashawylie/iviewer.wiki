@@ -6,4 +6,4 @@ Use loadImage widget method: `$('viewer').iviewer('loadImage', url)`
 
 ## Got Uncaught TypeError: Cannot read property 'mouse' of undefined in my console
 
-iviewer depend on jquery.ui, not standalone jquery. See #69 for details
+iviewer depend on jquery.ui, not standalone jquery. See https://github.com/can3p/iviewer/issues/69 for details
