@@ -51,7 +51,7 @@ Useful fields and methods:
 * fit() - fit image into container
 * center() - center image in container
 * zoom_by(value) - change image scale by value. E.g. +1 multiplies zoom by zoom_delta, -1 - reduces by zoom_delta
-* moveTo(x,y) - move point on the container to the center if container
+* moveTo(x,y) - move point on the container to the center of container
 * containerToImage(x,y) - converts point coordinates from container to image original
 * imageToContainer(x,y) - converts point coordinates from image original size to container
 * update() - update iviewer object to actual container size
